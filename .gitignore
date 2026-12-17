@@ -1,0 +1,73 @@
+# Build directories
+/build/
+/out/
+/cmake-build-*/
+/Debug/
+/Release/
+/x64/
+/x86/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+CMakeUserPresets.json
+compile_commands.json
+Testing/
+Makefile
+build.ninja
+.ninja_*
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# Visual Studio Code
+.vscode/
+
+# CLion
+.idea/
+
+# Compiled object files
+*.o
+*.obj
+
+# Compiled libraries
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+
+# Debugging files
+*.pdb
+*.ilk
+*.idb
+*.dmp
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
